@@ -1,0 +1,43 @@
+{
+  "name": "@apicanvas/mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) server for API Canvas — 600+ unified cloud AI video, image, 2K/4K upscale & audio generation endpoints with instant auto-refund.",
+  "type": "module",
+  "license": "MIT",
+  "author": "API Canvas <dev@apihuabu.cc>",
+  "homepage": "https://apihuabu.cc/?lang=en",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apicanvas-dev/apicanvas-mcp-server.git"
+  },
+  "bin": {
+    "apicanvas-mcp": "./bin/apicanvas-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "README_CN.md",
+    "LICENSE",
+    "smithery.yaml"
+  ],
+  "scripts": {
+    "start": "node ./bin/apicanvas-mcp.mjs",
+    "test": "node --test ./test/mcp-server.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-video",
+    "ai-image",
+    "ai-audio",
+    "multimodal-api",
+    "text-to-video",
+    "image-to-video",
+    "api-canvas"
+  ]
+}
