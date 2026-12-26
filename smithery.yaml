@@ -1,0 +1,23 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - apiCanvasKey
+    properties:
+      apiCanvasKey:
+        type: string
+        description: "Your API Canvas key (sk-hb-...) from https://apihuabu.cc/?lang=en"
+      apiCanvasBaseUrl:
+        type: string
+        default: "https://api.apihuabu.cc"
+        description: "API Canvas REST endpoint base URL"
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "@apicanvas/mcp-server"],
+      env: {
+        API_CANVAS_KEY: config.apiCanvasKey,
+        API_CANVAS_BASE_URL: config.apiCanvasBaseUrl || "https://api.apihuabu.cc"
+      }
+    })
