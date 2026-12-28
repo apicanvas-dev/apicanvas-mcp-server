@@ -2,7 +2,19 @@
 
 [中文说明](./README_CN.md) | **English**
 
+[![apicanvas-dev/apicanvas-mcp-server MCP server](https://glama.ai/mcp/servers/apicanvas-dev/apicanvas-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/apicanvas-dev/apicanvas-mcp-server)
+
 Zero-dependency **Model Context Protocol (MCP)** server connecting **Cursor**, **Claude Desktop**, **Windsurf**, and any MCP-compatible AI agent to **[API Canvas](https://apihuabu.cc/?lang=en)** — **600+ unified cloud AI video, image, 2K/4K upscale & audio generation endpoints** with **instant 0-second auto-refund** on failed or rejected jobs.
+
+## Glama MCP Server Listing
+
+Explore **[API Canvas MCP Server on Glama](https://glama.ai/mcp/servers/apicanvas-dev/apicanvas-mcp-server)** before installing locally:
+- Browse all 6 exposed tools and inspect the automated quality, license, and maintenance scores.
+- Test the server online with [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
+<a href="https://glama.ai/mcp/servers/apicanvas-dev/apicanvas-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/apicanvas-dev/apicanvas-mcp-server/badge" alt="API Canvas MCP Server" />
+</a>
 
 ## Available Tools
 
